@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "EventHubConsumer": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
